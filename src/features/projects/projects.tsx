@@ -122,7 +122,7 @@ export default function ProjectsSection() {
     },
     {
       id: 11,
-      title: 'Flow-Max',
+      title: 'Flow-Max (CLI)',
       description: 'An algorithmic system that determines the maximum possible flow or capacity between a source and a sink in a network, optimizing how resources move through connected paths.',
       category: 'Individual Projects',
       technologies: ['Java'],
